@@ -1,0 +1,25 @@
+{
+  "name": "web-content-assistant",
+  "version": "1.0.0",
+  "description": "智能提取网页正文、关键词高亮、导出Markdown的Chrome扩展",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "if exist dist rmdir /s /q dist",
+    "rebuild": "npm run clean && npm run build",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "chrome-extension",
+    "content-extractor",
+    "markdown",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.254",
+    "typescript": "^5.3.3"
+  }
+}
