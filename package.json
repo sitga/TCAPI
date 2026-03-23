@@ -1,0 +1,14 @@
+{
+  "name": "web-content-helper",
+  "version": "1.0.0",
+  "description": "Chrome Extension V3 - 网页内容辅助扩展",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.263",
+    "typescript": "^5.4.3"
+  }
+}

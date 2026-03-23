@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网页内容助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>网页内容助手</h1>
+    </header>
+
+    <section class="page-info">
+      <h2>页面信息</h2>
+      <div class="info-item">
+        <span class="label">标题：</span>
+        <span id="pageTitle" class="value">-</span>
+      </div>
+      <div class="info-item">
+        <span class="label">URL：</span>
+        <span id="pageUrl" class="value url">-</span>
+      </div>
+      <div class="info-item">
+        <span class="label">阅读时间：</span>
+        <span id="readTime" class="value">约 0 分钟</span>
+      </div>
+    </section>
+
+    <section class="actions">
+      <h2>操作</h2>
+      <div class="action-buttons">
+        <button id="extractBtn" class="btn btn-primary">提取正文</button>
+        <button id="copyMarkdownBtn" class="btn btn-secondary" disabled>复制为Markdown</button>
+        <button id="saveMarkdownBtn" class="btn btn-secondary" disabled>保存Markdown</button>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <h2>关键词高亮</h2>
+      <div class="highlight-controls">
+        <input type="text" id="keywordInput" placeholder="输入关键词..." class="input">
+        <div class="highlight-buttons">
+          <button id="highlightBtn" class="btn btn-primary">高亮</button>
+          <button id="clearHighlightBtn" class="btn btn-danger">取消高亮</button>
+        </div>
+      </div>
+      <div class="color-picker">
+        <label>高亮颜色：</label>
+        <input type="color" id="highlightColor" value="#FFFF00">
+      </div>
+    </section>
+
+    <section class="content-preview">
+      <h2>提取内容预览</h2>
+      <div id="contentPreview" class="preview-content">
+        <p class="empty-tip">点击「提取正文」按钮开始提取</p>
+      </div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
