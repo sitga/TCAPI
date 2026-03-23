@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网页内容助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">网页内容助手</h1>
+    </header>
+    
+    <section class="page-info">
+      <div class="info-item">
+        <span class="label">页面标题</span>
+        <span class="value" id="pageTitle">加载中...</span>
+      </div>
+      <div class="info-item">
+        <span class="label">页面地址</span>
+        <span class="value url" id="pageUrl" title="">加载中...</span>
+      </div>
+      <div class="info-item">
+        <span class="label">预估阅读</span>
+        <span class="value" id="readingTime">计算中...</span>
+      </div>
+    </section>
+    
+    <section class="actions">
+      <button class="btn btn-primary" id="extractBtn">
+        <span class="btn-icon">📄</span>
+        提取正文
+      </button>
+      
+      <div class="highlight-section">
+        <input type="text" class="input" id="keywordInput" placeholder="输入关键词...">
+        <div class="highlight-actions">
+          <button class="btn btn-secondary" id="highlightBtn">
+            <span class="btn-icon">🔍</span>
+            高亮
+          </button>
+          <button class="btn btn-outline" id="clearHighlightBtn">
+            清除
+          </button>
+        </div>
+      </div>
+      
+      <div class="export-section" id="exportSection" style="display: none;">
+        <div class="content-preview">
+          <div class="preview-header">
+            <span>提取结果</span>
+            <span class="char-count" id="charCount">0 字</span>
+          </div>
+          <div class="preview-content" id="contentPreview"></div>
+        </div>
+        
+        <div class="export-buttons">
+          <button class="btn btn-success" id="copyMdBtn">
+            <span class="btn-icon">📋</span>
+            复制为Markdown
+          </button>
+          <button class="btn btn-success" id="saveMdBtn">
+            <span class="btn-icon">💾</span>
+            保存Markdown
+          </button>
+        </div>
+      </div>
+    </section>
+    
+    <div class="status-bar" id="statusBar"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
